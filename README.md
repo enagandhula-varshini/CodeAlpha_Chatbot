@@ -1,2 +1,15 @@
-# CodeAlpha_Chatbot
-An AI-powered chatbot built as part of the CodeAlpha internship program
+# Smart AI Chatbot
+
+This project is developed for CodeAlpha Artificial Intelligence Internship.
+
+## Features
+- Smart chatbot replies
+- Multiple question handling
+- User-friendly interface
+- Responsive design
+- Real-time interaction
+
+## Technologies Used
+- HTML
+- CSS
+- JavaScript
